@@ -38,8 +38,8 @@ I hope that you have now been able to understand a bit more how you transfer you
 
 For example for updating my code to git hub i followed these easy steps:
 
-1.I saved it under index.html
-2.Then I git commit -m "first code" index.html
+1. I saved it under index.html
+2. Then I git commit -m "first code" index.html
 3. git push -u origin master
 
 
