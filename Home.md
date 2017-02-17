@@ -9,7 +9,7 @@ Welcome to the guide of how to get your HTML project to your git hub account!!
 git init
 
 4.Add the files in your new local repository. This stages them for the first commit.
-gitt add.
+git add.
 
 
  5.Add the files in the local repository and stages them for commit. To unstage a file, use 'git reset HEAD YOUR-FILE'.
@@ -34,6 +34,14 @@ git push origin master
 # Pushes the changes in your local repository up to the remote repository you specified as the origin.
 
 I hope that you have now been able to understand a bit more how you transfer your HTML project to your Git Hub account!!
+
+
+For example for updating my code to git hub i followed these easy steps:
+
+1.I saved it under index.html
+2.Then I git commit -m "first code" index.html
+3. git push -u origin master
+
 
   
 
